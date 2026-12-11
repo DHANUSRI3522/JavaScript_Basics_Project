@@ -1,0 +1,55 @@
+nav{
+   background-color: black; 
+   color: white;
+}
+
+ul,li{
+    display: inline-block;
+    color: gray;
+    cursor: pointer;
+}
+
+h1{
+    text-align: center;
+}
+
+ul{
+    margin-left: 560px;
+}
+
+.two{
+    border-color: black;
+    border-style: solid;
+    border-width: 3px;
+    display: inline-block;
+    width: 250px;
+    margin-left: 260px;
+}
+
+.three{
+    border-color: black;
+    border-style: solid;
+    border-width: 3px;
+    display: inline-block;
+    width: 250px;
+}
+
+.four{
+    border-color: black;
+    border-style: solid;
+    border-width: 3px;
+    display: inline-block;
+    width: 250px;
+}
+
+.button{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.five{
+    background-color: black;
+    color: white;
+}
